@@ -1,0 +1,19 @@
+{
+	"addons": {
+		"copy-attachment-url@copy-url-dev-v2": {
+			"updates": [
+				{
+					"version": "1.0.0",
+					"update_link": "https://github.com/jianglinghan/Zotero-copy-attachment-url/releases/download/v1.0.0/copy-attachment-url_v1.0.0.xpi",
+					"update_info_url": "https://github.com/jianglinghan/Zotero-copy-attachment-url/releases/tag/v1.0.0",
+					"applications": {
+						"zotero": {
+							"strict_min_version": "6.999",
+							"strict_max_version": "10.0.*"
+						}
+					}
+				}
+			]
+		}
+	}
+}

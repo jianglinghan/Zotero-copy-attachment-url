@@ -1,0 +1,35 @@
+<linkset>
+	<html:link rel="localization" href="copy-attachment-url.ftl"/>
+</linkset>
+<vbox>
+	<groupbox>
+		<caption label="UI Elements"/>
+		<vbox>
+			<checkbox id="copy-url-showToolbarButton"
+				label="Show Toolbar Button"
+				native="true"
+				preference="extensions.zotero.copy-attachment-url.showToolbarButton"/>
+			<checkbox id="copy-url-hideLabel"
+				label="Hide &quot;CopyURL&quot; Text on Toolbar Button"
+				native="true"
+				preference="extensions.zotero.copy-attachment-url.hideCopyUrlLabel"/>
+			<checkbox id="copy-url-showContextMenu"
+				label="Show Right-Click Context Menu"
+				native="true"
+				preference="extensions.zotero.copy-attachment-url.showContextMenu"/>
+			<checkbox id="copy-url-showToolsMenu"
+				label="Show in Tools Menu"
+				native="true"
+				preference="extensions.zotero.copy-attachment-url.showToolsMenu"/>
+		</vbox>
+	</groupbox>
+	<groupbox>
+		<caption label="Output"/>
+		<vbox>
+			<checkbox id="copy-url-copyNewline"
+				label="Separate Multiple URLs with Newline"
+				native="true"
+				preference="extensions.zotero.copy-attachment-url.copyNewline"/>
+		</vbox>
+	</groupbox>
+</vbox>

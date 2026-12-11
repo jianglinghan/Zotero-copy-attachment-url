@@ -1,0 +1,12 @@
+/* Toolbar button */
+.copy-attachment-url-btn {
+	list-style-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='context-fill' d='M4 1C2.346 1 1 2.346 1 4v8c0 1.654 1.346 3 3 3h4c1.654 0 3-1.346 3-3V9H9v3c0 .552-.448 1-1 1H4c-.552 0-1-.448-1-1V4c0-.552.448-1 1-1h4c.552 0 1 .448 1 1v3h2V4c0-1.654-1.346-3-3-3H4zm7 5v3H8v2h3v3h2v-3h3V9h-3V6h-2z'/%3E%3C/svg%3E");
+}
+
+/* Copied feedback state - change icon to checkmark */
+.copy-attachment-url-btn.copied {
+	list-style-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='%2300a854' d='M8 1C4.136 1 1 4.136 1 8s3.136 7 7 7 7-3.136 7-7-3.136-7-7-7zm3.646 5.354l-4 4a.5.5 0 0 1-.708 0l-2-2a.5.5 0 0 1 .708-.708L7.292 9.29l3.646-3.644a.5.5 0 0 1 .708.708z'/%3E%3C/svg%3E");
+}
+
+/* Hide label text is now handled by omitting data-l10n-id
+   at button creation time (_replaceToolbarButton in JS). */

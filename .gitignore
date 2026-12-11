@@ -1,0 +1,8 @@
+# XPI packages
+*.xpi
+
+# macOS
+.DS_Store
+
+# Editor
+*.sw?
