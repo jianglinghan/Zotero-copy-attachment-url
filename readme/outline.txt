@@ -1,5 +1,0 @@
-1. for Zotero item, you can click the button on toolbar(1.png) or right click zotero item(2.png) to copy URL of the attached file
-2. it will show a temporary ✅ when the URL copied sucessfully(3.png)
-3. for attached file under Zotero item, you can click the button on toolbar(4.png) or right click zotero item(5.png) to copy URL of the attached file
-4. it will show a temporary ✅ when the URL copied sucessfully(6.png)
-5. you can hide/show the "CopyURL" text by modify preferece(7.png,8.png) 
