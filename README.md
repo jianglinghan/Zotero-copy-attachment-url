@@ -1,5 +1,7 @@
 # Copy Attachment URL
 
+[![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/)
+
 A Zotero plugin that copies attachment file URLs to clipboard.
 
 ## Usage
